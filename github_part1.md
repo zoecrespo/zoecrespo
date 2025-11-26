@@ -4,7 +4,7 @@
 
 ---
 
-# 🔧 Requerimientos
+## 🔧 Requerimientos
 
 - Tener **Git instalado**
 - Tener **Python instalado**
@@ -14,7 +14,7 @@
 
 ---
 
-# 1. 🛠️ Configurar Git
+## 1. 🛠️ Configurar Git
 
 ```bash
 git config --global user.name "Tu Nombre"
@@ -24,7 +24,7 @@ git config --global --list
 
 ---
 
-# 2. 📁 Crear carpeta e iniciar Git
+## 2. 📁 Crear carpeta e iniciar Git
 
 ```bash
 cd ~/Documents
@@ -36,7 +36,7 @@ git status
 
 ---
 
-# 3. 🐍 Crear `main.py`
+## 3. 🐍 Crear `main.py`
 
 ```bash
 touch main.py
@@ -117,7 +117,7 @@ python main.py
 
 ---
 
-# 4. 💾 Primer commit
+## 4. 💾 Primer commit
 
 ```bash
 git add main.py
@@ -126,7 +126,7 @@ git commit -m "Add basic Python menu and number guessing game"
 
 ---
 
-# 5. 🌐 Subir a GitHub
+## 5. 🌐 Subir a GitHub
 
 ```bash
 git remote add origin https://github.com/{TuUsuario}/python-collab-demo.git
@@ -135,7 +135,7 @@ git push -u origin master
 
 ---
 
-# 6. 🌿 Crear rama para colaboración
+## 6. 🌿 Crear rama para colaboración
 
 ```bash
 git checkout -b feature-info-program
@@ -181,7 +181,7 @@ Crear Pull Request.
 
 ---
 
-# 7. 📥 Actualizar master
+## 7. 📥 Actualizar master
 
 ```bash
 git checkout master
@@ -190,7 +190,7 @@ git pull
 
 ---
 
-# 8. 📘 Crear README llamativo
+## 8. 📘 Crear README llamativo
 
 ```bash
 touch README.md
@@ -269,7 +269,7 @@ git push
 
 
 
-# 9. 🤖 Añadir ejercicios automáticos
+## 9. 🤖 Añadir ejercicios automáticos
 
 ```python
 EXERCISES = [
@@ -303,4 +303,4 @@ def show_random_exercise():
 
 ---
 
-# 🔚 Fin de la Parte 1
+## 🔚 Fin de la Parte 1
